@@ -6,7 +6,7 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-sanganaka-v2-portalicons';
+const CACHE_NAME = 'shriradhakrishna-sanganaka-v3-20261229';
 const APP_SHELL = [
   './',
   './index.html',
