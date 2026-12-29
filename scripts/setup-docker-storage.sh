@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Shriradhakrishnasharnam Informatics — Shri Sanganaka
-# Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+# Shriradhakrishnasharnam Informatics — Shriradhakrishna Sanganaka
+# Copyright (C) 2026 Shriradhakrishnasharnam Informatics
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # Safe helper script to inspect free disk space inside GitHub Codespaces (or Linux)
@@ -18,7 +18,7 @@ DOCKER_DATA_DIR="/tmp/docker-data"
 DAEMON_JSON="/etc/docker/daemon.json"
 
 print_disk_report() {
-  echo "=== Shri Sanganaka — Disk Space Inspection ==="
+  echo "=== Shriradhakrishna Sanganaka — Disk Space Inspection ==="
   df -h / /tmp /workspaces 2>/dev/null || df -h
   echo ""
   if command -v docker >/dev/null 2>&1; then

@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -10,13 +10,13 @@
   'use strict';
 
   const STORAGE_KEY = 'shri_sanganaka_lang';
-  const REPO_URL = 'https://github.com/Shriradhakrishnasharnam-Informatics/shri-sanganaka';
+  const REPO_URL = 'https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka';
 
   const DEVANAGARI_DIGITS = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
 
   const TRANSLATIONS = {
     en: {
-      osName: 'Shri Sanganaka',
+      osName: 'Shriradhakrishna Sanganaka',
       osTagline: 'Offline-First Persistent Personal Computer',
       osSubTagline: 'PWA + WASM • Zero Telemetry',
       initiative: 'A Shriradhakrishnasharnam Informatics Initiative',
@@ -61,7 +61,7 @@
       appTerminal: 'Shri Terminal & WASM',
       appEditor: 'Code & Text Studio',
       appCloudPC: 'Cloud PC Bridge',
-      appEcosystem: 'Shri Ecosystem',
+      appEcosystem: 'Shriradhakrishna Software Ecosystem',
       appTaskMgr: 'Task Manager',
       appSettings: 'System Settings',
 
@@ -110,7 +110,7 @@
       // Terminal & WASM
       tabTerminal: 'Terminal',
       tabWasm: 'WASM Sandbox',
-      termWelcome: 'Shri Sanganaka Terminal — Persistent FS (IndexedDB: SRK_Sanganaka_FS)\nType "help" for available commands.',
+      termWelcome: 'Shriradhakrishna Sanganaka Terminal — Persistent FS (IndexedDB: SRK_Sanganaka_FS)\nType "help" for available commands.',
       termHelp: [
         'Available commands:',
         '  help               Show this help message',
@@ -230,7 +230,7 @@
     },
 
     hi: {
-      osName: 'श्री सङ्गणक',
+      osName: 'श्रीराधाकृष्ण सङ्गणक',
       osTagline: 'ऑफ़लाइन-प्रथम स्थायी व्यक्तिगत संगणक',
       osSubTagline: 'PWA + WASM • शून्य टेलीमेट्री',
       initiative: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
@@ -320,7 +320,7 @@
 
       tabTerminal: 'टर्मिनल',
       tabWasm: 'WASM सैंडबॉक्स',
-      termWelcome: 'श्री सङ्गणक टर्मिनल — स्थायी फ़ाइल प्रणाली (IndexedDB: SRK_Sanganaka_FS)\nउपलब्ध कमांड देखने के लिए "help" टाइप करें।',
+      termWelcome: 'श्रीराधाकृष्ण सङ्गणक टर्मिनल — स्थायी फ़ाइल प्रणाली (IndexedDB: SRK_Sanganaka_FS)\nउपलब्ध कमांड देखने के लिए "help" टाइप करें।',
       termHelp: [
         'उपलब्ध कमांड:',
         '  help               सहायता संदेश दिखाएँ',
@@ -436,7 +436,7 @@
     },
 
     sa: {
-      osName: 'श्री सङ्गणकः',
+      osName: 'श्रीराधाकृष्ण सङ्गणकः',
       osTagline: 'ऑफ़लाइन-प्रथमः स्थायी वैयक्तिकः संगणकः',
       osSubTagline: 'PWA + WASM • शून्य-टेलिमेट्री',
       initiative: 'श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
@@ -526,7 +526,7 @@
 
       tabTerminal: 'टर्मिनल',
       tabWasm: 'WASM क्रीडाक्षेत्रम्',
-      termWelcome: 'श्री सङ्गणकः टर्मिनल — स्थायी सञ्चिकातन्त्रम् (IndexedDB: SRK_Sanganaka_FS)\nउपलब्ध-आदेशार्थं "help" इति लिखतु।',
+      termWelcome: 'श्रीराधाकृष्ण सङ्गणकः टर्मिनल — स्थायी सञ्चिकातन्त्रम् (IndexedDB: SRK_Sanganaka_FS)\nउपलब्ध-आदेशार्थं "help" इति लिखतु।',
       termHelp: [
         'उपलब्धाः आदेशाः:',
         '  help               सहायतासन्देशं दर्शयतु',

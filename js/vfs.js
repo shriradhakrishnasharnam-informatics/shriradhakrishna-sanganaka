@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -212,7 +212,7 @@
 
     const welcomeText = [
       '================================================================',
-      '  Welcome to Shri Sanganaka (श्री सङ्गणक | श्री सङ्गणकः)',
+      '  Welcome to Shriradhakrishna Sanganaka (श्रीराधाकृष्ण सङ्गणक | श्रीराधाकृष्ण सङ्गणकः)',
       '================================================================',
       '',
       '[English]',
@@ -235,7 +235,7 @@
       '— A Shriradhakrishnasharnam Informatics Initiative',
       '— श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम',
       '— श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः',
-      'Source (GNU AGPLv3): https://github.com/Shriradhakrishnasharnam-Informatics/shri-sanganaka'
+      'Source (GNU AGPLv3): https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka'
     ].join('\n');
 
     await writeFile('/home/user/Documents/Welcome.txt', welcomeText, { mimeType: 'text/plain', silent: true });
@@ -246,7 +246,7 @@
       '<html lang="en">',
       '<head>',
       '  <meta charset="UTF-8" />',
-      '  <title>Hello Shri Sanganaka</title>',
+      '  <title>Hello Shriradhakrishna Sanganaka</title>',
       '  <style>',
       '    body { font-family: system-ui, sans-serif; padding: 28px; background: #fff8ee; color: #2b1d14; }',
       '    h1 { color: #d84315; margin-bottom: 6px; }',
@@ -254,7 +254,7 @@
       '  </style>',
       '</head>',
       '<body>',
-      '  <h1>श्री सङ्गणक • Hello World!</h1>',
+      '  <h1>श्रीराधाकृष्ण सङ्गणक • Hello World!</h1>',
       '  <p>Edit this file in <strong>Code &amp; Text Studio</strong> and click <em>Live Preview</em>.</p>',
       '  <button onclick="document.getElementById(\'out\').textContent = \'Time: \' + new Date().toLocaleTimeString()">Check Clock</button>',
       '  <p id="out"></p>',
@@ -541,7 +541,7 @@
   async function exportSnapshot() {
     const nodes = await idbAll();
     return {
-      format: 'shri-sanganaka-snapshot',
+      format: 'shriradhakrishna-sanganaka-snapshot',
       version: 1,
       dbName: DB_NAME,
       exportedAt: new Date().toISOString(),
@@ -550,7 +550,7 @@
   }
 
   async function importSnapshot(snapshot) {
-    if (!snapshot || snapshot.format !== 'shri-sanganaka-snapshot' || !Array.isArray(snapshot.nodes)) {
+    if (!snapshot || snapshot.format !== 'shriradhakrishna-sanganaka-snapshot' || !Array.isArray(snapshot.nodes)) {
       throw new Error('Invalid snapshot format');
     }
     await idbClear();

@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -9,17 +9,17 @@
 (function () {
   'use strict';
 
-  const CODESPACE_URL = 'https://codespaces.new/Shriradhakrishnasharnam-Informatics/shri-sanganaka';
-  const FORK_URL = 'https://github.com/Shriradhakrishnasharnam-Informatics/shri-sanganaka/fork';
+  const CODESPACE_URL = 'https://codespaces.new/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka';
+  const FORK_URL = 'https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka/fork';
 
   function buildComposeYaml(cfg) {
     if (cfg.os === 'linux') {
       return [
-        '# Shri Sanganaka — Generated Ubuntu XFCE Linux Desktop',
+        '# Shriradhakrishna Sanganaka — Generated Ubuntu XFCE Linux Desktop',
         'services:',
         '  ubuntu-xfce:',
         '    image: lscr.io/linuxserver/webtop:ubuntu-xfce',
-        '    container_name: shri-sanganaka-linux',
+        '    container_name: shriradhakrishna-sanganaka-linux',
         '    security_opt:',
         '      - seccomp:unconfined',
         '    environment:',
@@ -28,7 +28,7 @@
         '      TZ: "Asia/Kolkata"',
         '      CUSTOM_USER: "${LINUX_USER:-shriuser}"',
         '      PASSWORD: "${LINUX_PASSWORD:-ChangeMeNow123!}"',
-        '      TITLE: "Shri Sanganaka — Ubuntu XFCE"',
+        '      TITLE: "Shriradhakrishna Sanganaka — Ubuntu XFCE"',
         '    ports:',
         '      - "3000:3000"',
         '      - "3001:3001"',
@@ -44,11 +44,11 @@
 
     const winVer = cfg.os === 'win11' ? '11' : '10';
     return [
-      `# Shri Sanganaka — Generated Windows ${winVer} Desktop`,
+      `# Shriradhakrishna Sanganaka — Generated Windows ${winVer} Desktop`,
       'services:',
       '  windows:',
       '    image: dockurr/windows:latest',
-      '    container_name: shri-sanganaka-windows',
+      '    container_name: shriradhakrishna-sanganaka-windows',
       '    environment:',
       `      VERSION: "\${WINDOWS_VERSION:-${winVer}}"`,
       `      RAM_SIZE: "\${RAM_SIZE:-${cfg.ram}}"`,

@@ -1,6 +1,6 @@
 /*
  * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+ * Copyright (C) 2026 Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -728,7 +728,7 @@
   function triggerGlobalSnapshotExport() {
     ShriVFS.exportSnapshot().then((snap) => {
       const stamp = new Date().toISOString().slice(0, 10);
-      ShriVFS.downloadHostFile(`shri-sanganaka-${stamp}.sanganaka.json`, JSON.stringify(snap, null, 2), 'application/json');
+      ShriVFS.downloadHostFile(`shriradhakrishna-sanganaka-${stamp}.sanganaka.json`, JSON.stringify(snap, null, 2), 'application/json');
       toast(ShriI18n.t('toastSnapshotSaved'));
     });
   }

@@ -1,17 +1,13 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
 <div align="center">
 
-<img src="./favicon.svg" width="84" height="84" alt="Shri Sanganaka Emblem" />
+<img src="./favicon.svg" width="84" height="84" alt="Shriradhakrishna Sanganaka Emblem" />
 
-# Shri Sanganaka · श्री सङ्गणक · श्री सङ्गणकः
+# Shriradhakrishna Sanganaka · श्रीराधाकृष्ण सङ्गणक · श्रीराधाकृष्ण सङ्गणकः
 
 **Dual-Mode Persistent Personal Computer: 100% Offline Browser Desktop OS (PWA + WebAssembly) &amp; User-Owned Cloud Windows 10/11 &amp; Linux Desktop**
 
-[![Live PWA](https://img.shields.io/badge/Live%20PWA-Launch%20Now-D84315?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shri-sanganaka/)
-[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in-GitHub%20Codespaces-1F2328?style=for-the-badge&logo=github)](https://codespaces.new/Shriradhakrishnasharnam-Informatics/shri-sanganaka)
+[![Live PWA](https://img.shields.io/badge/Live%20PWA-Launch%20Now-D84315?style=for-the-badge)](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sanganaka/)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in-GitHub%20Codespaces-1F2328?style=for-the-badge&logo=github)](https://codespaces.new/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka)
 [![License: GNU AGPLv3](https://img.shields.io/badge/License-GNU%20AGPLv3-blue?style=for-the-badge)](./LICENSE)
 [![Offline-First PWA](https://img.shields.io/badge/Offline--First-PWA%20%2B%20WASM-2E7D32?style=for-the-badge)](#mode-1--100-offline-browser-pc-pwa--wasm)
 [![Trilingual UI](https://img.shields.io/badge/UI-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%20%7C%20English%20%7C%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%AE%E0%A5%8D-FF8F00?style=for-the-badge)](#features)
@@ -22,9 +18,9 @@
 
 ## Overview
 
-**Shri Sanganaka** is an open-source, privacy-first, zero-ad, zero-telemetry **dual-mode Persistent Personal Computer** created by **Shriradhakrishnasharnam Informatics**:
+**Shriradhakrishna Sanganaka** is an open-source, privacy-first, zero-ad, zero-telemetry **dual-mode Persistent Personal Computer** created by **Shriradhakrishnasharnam Informatics**:
 
-- **Mode 1 — 100% Offline Browser Desktop OS (PWA + WebAssembly):** Hosted statically on GitHub Pages with IndexedDB persistent storage (`SRK_Sanganaka_FS`), multi-window desktop shell, File Explorer, Terminal + offline WebAssembly runner, multi-tab Code & Text Studio, Shri Ecosystem Launcher, Task Manager, and System Settings. Works offline on Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
+- **Mode 1 — 100% Offline Browser Desktop OS (PWA + WebAssembly):** Hosted statically on GitHub Pages with IndexedDB persistent storage (`SRK_Sanganaka_FS`), multi-window desktop shell, File Explorer, Terminal + offline WebAssembly runner, multi-tab Code & Text Studio, Shriradhakrishna Software Ecosystem Launcher, Task Manager, and System Settings. Works offline on Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 - **Mode 2 — User-Owned Cloud PC (Docker &amp; GitHub Codespaces):** Clean, transparent `docker/windows.yml`, `docker/linux-desktop.yml`, and `.devcontainer/devcontainer.json` configurations so you can boot full **Windows 10**, **Windows 11**, or **Ubuntu XFCE Linux** in your browser — strictly on your **own** GitHub account quota or local Docker host.
 
 ---
@@ -70,8 +66,8 @@
    - Multi-tab editor with line numbers, syntax highlighting (HTML, CSS, JS, JSON, Markdown, Python), sandboxed live preview iframe, word wrap, font sizing, and Open/Save integrated with `SRK_Sanganaka_FS`.
 5. **User-Owned Cloud PC Bridge**
    - Direct Codespaces &amp; Fork buttons, trilingual privacy guarantee, interactive `docker-compose.yml` + `.env` generator, noVNC URL connector, 5-step quick-start guide, and honest licensing/quota note.
-6. **Shri Ecosystem App Launcher**
-   - One-tap launch cards for *Shri Panchangam*, *Shri Pratispardha*, *Shri Vittam*, *Shri Aarogyam*, *Shri Karyalaya*, *Shri Anveshaka*, and *Shri Sarvam*.
+6. **Shriradhakrishna Software Ecosystem App Launcher**
+   - One-tap launch cards for *Shriradhakrishna Panchangam*, *Shriradhakrishna Pratispardha*, *Shriradhakrishna Vittam*, *Shriradhakrishna Aarogyam*, *Shriradhakrishna Karyalaya*, *Shriradhakrishna Anveshaka*, and *Shriradhakrishna Sarvam*.
 7. **Task Manager &amp; System Settings**
    - Live IndexedDB quota meter, running window process list with Force Close, wallpaper/theme/font/language settings, Reset Virtual Disk, and Snapshot backup/restore.
 
@@ -80,12 +76,12 @@
 ## Quick Start
 
 ### Option 1: Instant Offline Browser PC
-Open **[https://shriradhakrishnasharnam-informatics.github.io/shri-sanganaka/](https://shriradhakrishnasharnam-informatics.github.io/shri-sanganaka/)** in any modern browser and optionally install it as a PWA for full offline access.
+Open **[https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sanganaka/](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sanganaka/)** in any modern browser and optionally install it as a PWA for full offline access.
 
 To run locally from source:
 ```bash
-git clone https://github.com/Shriradhakrishnasharnam-Informatics/shri-sanganaka.git
-cd shri-sanganaka
+git clone https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka.git
+cd shriradhakrishna-sanganaka
 python3 -m http.server 8080
 # Open http://localhost:8080
 ```
@@ -137,6 +133,15 @@ docker compose -f docker/linux-desktop.yml --env-file .env up -d
 **श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम**  
 **श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः**
 
-[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) • [Source Code (GNU AGPLv3)](https://github.com/Shriradhakrishnasharnam-Informatics/shri-sanganaka)
+[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) • [Source Code (GNU AGPLv3)](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sanganaka)
 
+</div>
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
 </div>

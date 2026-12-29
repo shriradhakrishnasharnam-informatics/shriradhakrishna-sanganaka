@@ -1,5 +1,5 @@
-# Shriradhakrishnasharnam Informatics — Shri Sanganaka
-# Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
+# Shriradhakrishnasharnam Informatics — Shriradhakrishna Sanganaka
+# Copyright (C) 2026 Shriradhakrishnasharnam Informatics
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # Zero-Host User-Owned Windows 10 / 11 Container Configuration
@@ -16,7 +16,7 @@
 services:
   windows:
     image: dockurr/windows:latest
-    container_name: shri-sanganaka-windows
+    container_name: shriradhakrishna-sanganaka-windows
     environment:
       VERSION: "${WINDOWS_VERSION:-10}"
       RAM_SIZE: "${RAM_SIZE:-4G}"
@@ -41,4 +41,4 @@ services:
 
 volumes:
   windows-data:
-    name: shri-sanganaka-windows-data
+    name: shriradhakrishna-sanganaka-windows-data
