@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 <div align="center">
 
 <img src="./favicon.svg" width="84" height="84" alt="Shri Sanganaka Emblem" />

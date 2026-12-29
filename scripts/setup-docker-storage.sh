@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Shriradhakrishnasharnam Informatics — Shri Sanganaka
-# Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+# Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # Safe helper script to inspect free disk space inside GitHub Codespaces (or Linux)

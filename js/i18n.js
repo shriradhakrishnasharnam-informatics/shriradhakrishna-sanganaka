@@ -1,6 +1,6 @@
 /*
- * Shriradhakrishnasharnam Informatics — Shri Software Ecosystem
- * Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+ * Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem
+ * Copyright (C) 2026 B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
@@ -193,7 +193,7 @@
       cloudNoteBody: 'Ubuntu XFCE Linux is 100% open-source and requires no OS license. Windows 10/11 containers download official Microsoft evaluation/installation images and remain subject to Microsoft\'s own license terms (you are responsible for supplying any required license key). GitHub Personal Free accounts include a limited monthly Codespaces allowance — monitor your usage in GitHub Settings → Billing.',
 
       // Ecosystem
-      ecoTitle: 'Shri Software Ecosystem Command Center',
+      ecoTitle: 'Shriradhakrishna Software Ecosystem Command Center',
       ecoSubtitle: 'Open sibling offline-first, ad-free Progressive Web Apps under Shriradhakrishnasharnam Informatics.',
       ecoLaunch: 'Open App',
       ecoRepo: 'GitHub',
