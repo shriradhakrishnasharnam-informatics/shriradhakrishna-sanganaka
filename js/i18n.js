@@ -274,7 +274,7 @@
       appTerminal: 'श्री टर्मिनल व WASM',
       appEditor: 'कोड व टेक्स्ट स्टूडियो',
       appCloudPC: 'क्लाउड पीसी ब्रिज',
-      appEcosystem: 'श्री इकोसिस्टम',
+      appEcosystem: 'श्रीराधाकृष्ण पारिस्थितिकी',
       appTaskMgr: 'कार्य प्रबंधक',
       appSettings: 'सिस्टम सेटिंग्स',
 
