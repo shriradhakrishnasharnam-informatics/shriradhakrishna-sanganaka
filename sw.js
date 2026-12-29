@@ -6,12 +6,17 @@
  * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
  */
 
-const CACHE_NAME = 'shriradhakrishna-sanganaka-v1-orglogo';
+const CACHE_NAME = 'shriradhakrishna-sanganaka-v2-portalicons';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
   './favicon.svg',
+  './assets/icons/icon-512.png',
+  './assets/icons/icon-192.png',
+  './assets/icons/apple-touch-icon.png',
+  './assets/icons/shriradhakrishna-sanganaka-logo.svg',
+  './assets/icons/shriradhakrishna-sanganaka-icon.svg',
   './css/styles.css',
   './js/i18n.js',
   './js/vfs.js',

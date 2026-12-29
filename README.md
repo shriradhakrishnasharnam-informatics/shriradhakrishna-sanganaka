@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./favicon.svg" width="84" height="84" alt="Shriradhakrishna Sanganaka Emblem" />
+<img src="./assets/icons/shriradhakrishna-sanganaka-logo.svg" width="144" height="144" alt="Shriradhakrishna Sanganaka" />
 
 # Shriradhakrishna Sanganaka · श्रीराधाकृष्ण सङ्गणक · श्रीराधाकृष्ण सङ्गणकः
 
@@ -140,7 +140,7 @@ docker compose -f docker/linux-desktop.yml --env-file .env up -d
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <img src="./assets/org/shriradhakrishnasharnam-informatics-logo.svg" width="56" height="56" alt="Shriradhakrishnasharnam Informatics" />
   <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
   <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
   <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
