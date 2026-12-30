@@ -90,11 +90,11 @@
   ];
 
   function mountEcosystem(root, ctx) {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     const esc = ShriWM.escapeHtml;
 
     function render() {
-      const lang = ShriI18n.getLang();
+      const lang = ShriradhakrishnaI18n.getLang();
       ctx.setTitleSuffix(t('ecoTitle'));
       root.innerHTML = `
         <div class="scroll-pane">

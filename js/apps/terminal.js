@@ -110,7 +110,7 @@
   }
 
   function mountTerminal(root, ctx) {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     const esc = ShriWM.escapeHtml;
     let activeTab = (ctx.args && ctx.args.tab) || 'terminal';
     let cwd = (ctx.args && ctx.args.cwd) || ShriVFS.HOME;
@@ -202,7 +202,7 @@
             break;
 
           case 'date': {
-            const d = ShriI18n.formatDateTime(new Date());
+            const d = ShriradhakrishnaI18n.formatDateTime(new Date());
             appendLine(`${d.date} ${d.time} (${new Date().toISOString()})`);
             break;
           }
@@ -210,11 +210,11 @@
           case 'sysinfo': {
             const info = await ShriVFS.getStorageInfo();
             appendLine([
-              `OS: ${t('osName')} (${ShriI18n.getLang().toUpperCase()})`,
+              `OS: ${t('osName')} (${ShriradhakrishnaI18n.getLang().toUpperCase()})`,
               `VFS Database: ${info.dbName} (${info.usingFallback ? 'memory fallback' : 'IndexedDB'})`,
               `Nodes: ${info.nodesCount} (${info.fileCount} files, ${info.dirCount} dirs)`,
-              `Logical Size: ${ShriI18n.formatBytes(info.totalBytes)}`,
-              `Browser Quota: ${info.quota ? ShriI18n.formatBytes(info.usage) + ' / ' + ShriI18n.formatBytes(info.quota) : 'N/A'}`,
+              `Logical Size: ${ShriradhakrishnaI18n.formatBytes(info.totalBytes)}`,
+              `Browser Quota: ${info.quota ? ShriradhakrishnaI18n.formatBytes(info.usage) + ' / ' + ShriradhakrishnaI18n.formatBytes(info.quota) : 'N/A'}`,
               `Online: ${navigator.onLine ? 'Yes' : 'No'}`,
               `WebAssembly: ${typeof WebAssembly === 'object' ? 'Supported' : 'Unavailable'}`
             ].join('\n'), 'term-info');
@@ -589,7 +589,7 @@
             b.type = 'button';
             b.className = 'btn';
             b.style.justifyContent = 'flex-start';
-            b.textContent = `⚡ ${f.path} (${ShriI18n.formatBytes(f.size)})`;
+            b.textContent = `⚡ ${f.path} (${ShriradhakrishnaI18n.formatBytes(f.size)})`;
             b.onclick = () => {
               close();
               loadWasmFromVfs(f.path);

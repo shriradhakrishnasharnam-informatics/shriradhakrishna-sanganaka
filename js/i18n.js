@@ -712,7 +712,7 @@
     return `${(n / (1024 * 1024 * 1024)).toFixed(2)} GB`;
   }
 
-  window.ShriI18n = {
+  window.ShriradhakrishnaI18n = {
     REPO_URL,
     t,
     getLang: () => currentLang,

@@ -99,7 +99,7 @@
   }
 
   function mountCloudPC(root, ctx) {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     const esc = ShriWM.escapeHtml;
     const cfg = {
       os: 'win10',

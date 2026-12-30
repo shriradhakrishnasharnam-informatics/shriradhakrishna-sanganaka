@@ -65,7 +65,7 @@
   }
 
   function mountEditor(root, ctx) {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     const esc = ShriWM.escapeHtml;
     let tabCounter = 1;
     let tabs = [];

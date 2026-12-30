@@ -32,7 +32,7 @@
   }
 
   function mountExplorer(root, ctx) {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     const esc = ShriWM.escapeHtml;
     let cwd = (ctx.args && ctx.args.path) || '/home/user';
     let viewMode = 'grid';
@@ -142,7 +142,7 @@
                           <tr class="${selectedPath === n.path ? 'is-selected' : ''}" data-path="${esc(n.path)}" data-type="${n.type}">
                             <td>${iconForNode(n)} ${esc(n.name)}</td>
                             <td>${esc(n.type === 'dir' ? t('typeFolder') : t('typeFile'))}</td>
-                            <td>${n.type === 'dir' ? '—' : esc(ShriI18n.formatBytes(n.size))}</td>
+                            <td>${n.type === 'dir' ? '—' : esc(ShriradhakrishnaI18n.formatBytes(n.size))}</td>
                             <td>${esc(new Date(n.updatedAt).toLocaleString())}</td>
                           </tr>
                         `).join('')}

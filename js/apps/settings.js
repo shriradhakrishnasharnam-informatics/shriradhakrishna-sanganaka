@@ -11,7 +11,7 @@
 
   function createSystemConsole(defaultTab) {
     return function mount(root, ctx) {
-      const t = ShriI18n.t;
+      const t = ShriradhakrishnaI18n.t;
       const esc = ShriWM.escapeHtml;
       let activeTab = (ctx.args && ctx.args.tab) || defaultTab;
 
@@ -22,7 +22,7 @@
         const curTheme = ShriWM.getTheme();
         const curWp = ShriWM.getWallpaper();
         const curFs = ShriWM.getFontSize();
-        const curLang = ShriI18n.getLang();
+        const curLang = ShriradhakrishnaI18n.getLang();
 
         const wpOptions = [
           { id: 'saffron-dawn', label: t('wpSaffronDawn') },
@@ -85,14 +85,14 @@
                 <h3>${esc(t('setStorageTitle'))}</h3>
                 <p style="margin:0;font-size:0.88rem">${esc(t('setStorageFiles', { n: `${storage.fileCount} / ${storage.dirCount}` }))}</p>
                 <p style="margin:0;font-size:0.84rem;color:var(--text-secondary)">
-                  ${esc(t('setStorageQuota'))}: ${esc(ShriI18n.formatBytes(storage.usage))} / ${storage.quota ? esc(ShriI18n.formatBytes(storage.quota)) : 'Browser Default'}
+                  ${esc(t('setStorageQuota'))}: ${esc(ShriradhakrishnaI18n.formatBytes(storage.usage))} / ${storage.quota ? esc(ShriradhakrishnaI18n.formatBytes(storage.quota)) : 'Browser Default'}
                   (${quotaPct.toFixed(2)}%)
                 </p>
                 <div class="meter-bar" role="progressbar" aria-valuenow="${quotaPct.toFixed(1)}" aria-valuemin="0" aria-valuemax="100">
                   <div class="meter-fill" style="width:${Math.max(2, quotaPct)}%"></div>
                 </div>
                 <p style="margin:0;font-size:0.8rem;color:var(--text-muted)">
-                  Logical VFS size: ${esc(ShriI18n.formatBytes(storage.totalBytes))} • Engine: ${storage.usingFallback ? 'In-Memory Fallback' : 'IndexedDB'}
+                  Logical VFS size: ${esc(ShriradhakrishnaI18n.formatBytes(storage.totalBytes))} • Engine: ${storage.usingFallback ? 'In-Memory Fallback' : 'IndexedDB'}
                 </p>
               </section>
 
@@ -147,7 +147,7 @@
           btn.onclick = () => { ShriWM.applyFontSize(btn.dataset.fs); render(); };
         });
         root.querySelectorAll('[data-lang-set]').forEach((btn) => {
-          btn.onclick = () => { ShriI18n.setLang(btn.dataset.langSet); };
+          btn.onclick = () => { ShriradhakrishnaI18n.setLang(btn.dataset.langSet); };
         });
 
         const expBtn = root.querySelector('#set-export-snap');

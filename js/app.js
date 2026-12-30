@@ -14,8 +14,8 @@
     await ShriVFS.init();
 
     // Wire i18n listener & apply initial language
-    ShriI18n.onChange(() => ShriWM.syncTranslations());
-    ShriI18n.setLang(ShriI18n.getLang());
+    ShriradhakrishnaI18n.onChange(() => ShriWM.syncTranslations());
+    ShriradhakrishnaI18n.setLang(ShriradhakrishnaI18n.getLang());
 
     // Taskbar & Start Menu controls
     document.getElementById('start-btn').addEventListener('click', (e) => {
@@ -36,7 +36,7 @@
     });
 
     document.querySelectorAll('.lang-btn').forEach((btn) => {
-      btn.addEventListener('click', () => ShriI18n.setLang(btn.dataset.lang));
+      btn.addEventListener('click', () => ShriradhakrishnaI18n.setLang(btn.dataset.lang));
     });
 
     document.getElementById('theme-toggle-btn').addEventListener('click', () => {
@@ -55,9 +55,9 @@
         const text = await file.text();
         const data = JSON.parse(text);
         await ShriVFS.importSnapshot(data);
-        ShriWM.toast(ShriI18n.t('toastSnapshotLoaded'));
+        ShriWM.toast(ShriradhakrishnaI18n.t('toastSnapshotLoaded'));
       } catch (err) {
-        ShriWM.toast(`${ShriI18n.t('toastSnapshotError')}: ${err.message}`);
+        ShriWM.toast(`${ShriradhakrishnaI18n.t('toastSnapshotError')}: ${err.message}`);
       }
     });
 
@@ -76,7 +76,7 @@
     desktop.addEventListener('contextmenu', (e) => {
       if (e.target.closest('.window') || e.target.closest('.desktop-icon')) return;
       e.preventDefault();
-      const t = ShriI18n.t;
+      const t = ShriradhakrishnaI18n.t;
       ShriWM.showContextMenu(e.clientX, e.clientY, [
         {
           icon: '📁',

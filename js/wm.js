@@ -110,8 +110,8 @@
         title,
         bodyEl: wrap,
         buttons: [
-          { label: ShriI18n.t('cancel'), onClick: () => resolve(null) },
-          { label: ShriI18n.t('ok'), className: 'btn-primary', onClick: () => resolve(input.value.trim()) }
+          { label: ShriradhakrishnaI18n.t('cancel'), onClick: () => resolve(null) },
+          { label: ShriradhakrishnaI18n.t('ok'), className: 'btn-primary', onClick: () => resolve(input.value.trim()) }
         ]
       });
 
@@ -135,8 +135,8 @@
         title,
         bodyHtml: `<p style="margin:0">${escapeHtml(message)}</p>`,
         buttons: [
-          { label: ShriI18n.t('cancel'), onClick: () => resolve(false) },
-          { label: ShriI18n.t('confirm'), className: danger ? 'btn-danger' : 'btn-primary', onClick: () => resolve(true) }
+          { label: ShriradhakrishnaI18n.t('cancel'), onClick: () => resolve(false) },
+          { label: ShriradhakrishnaI18n.t('confirm'), className: danger ? 'btn-danger' : 'btn-primary', onClick: () => resolve(true) }
         ]
       });
     });
@@ -225,7 +225,7 @@
     el.style.left = `${left}px`;
     el.style.top = `${top}px`;
 
-    const titleText = ShriI18n.t(def.titleKey);
+    const titleText = ShriradhakrishnaI18n.t(def.titleKey);
     el.innerHTML = `
       <header class="window-header">
         <div class="window-title-group">
@@ -233,11 +233,11 @@
           <span class="window-title">${escapeHtml(titleText)}</span>
         </div>
         <div class="window-controls">
-          <button type="button" class="win-btn win-btn-snap-left" data-act="snap-left" title="${escapeHtml(ShriI18n.t('snapLeft'))}">◧</button>
-          <button type="button" class="win-btn win-btn-snap-right" data-act="snap-right" title="${escapeHtml(ShriI18n.t('snapRight'))}">◨</button>
-          <button type="button" class="win-btn win-btn-min" data-act="min" title="${escapeHtml(ShriI18n.t('minimize'))}">−</button>
-          <button type="button" class="win-btn win-btn-max" data-act="max" title="${escapeHtml(ShriI18n.t('maximize'))}">□</button>
-          <button type="button" class="win-btn win-btn-close" data-act="close" title="${escapeHtml(ShriI18n.t('close'))}">×</button>
+          <button type="button" class="win-btn win-btn-snap-left" data-act="snap-left" title="${escapeHtml(ShriradhakrishnaI18n.t('snapLeft'))}">◧</button>
+          <button type="button" class="win-btn win-btn-snap-right" data-act="snap-right" title="${escapeHtml(ShriradhakrishnaI18n.t('snapRight'))}">◨</button>
+          <button type="button" class="win-btn win-btn-min" data-act="min" title="${escapeHtml(ShriradhakrishnaI18n.t('minimize'))}">−</button>
+          <button type="button" class="win-btn win-btn-max" data-act="max" title="${escapeHtml(ShriradhakrishnaI18n.t('maximize'))}">□</button>
+          <button type="button" class="win-btn win-btn-close" data-act="close" title="${escapeHtml(ShriradhakrishnaI18n.t('close'))}">×</button>
         </div>
       </header>
       <div class="window-body"></div>
@@ -416,14 +416,14 @@
 
   function updateWindowTitle(win) {
     const titleEl = win.el.querySelector('.window-title');
-    const base = ShriI18n.t(win.def.titleKey);
+    const base = ShriradhakrishnaI18n.t(win.def.titleKey);
     const full = win.titleSuffix ? `${base} — ${win.titleSuffix}` : base;
     if (titleEl) titleEl.textContent = full;
-    win.el.querySelector('.win-btn-snap-left').title = ShriI18n.t('snapLeft');
-    win.el.querySelector('.win-btn-snap-right').title = ShriI18n.t('snapRight');
-    win.el.querySelector('.win-btn-min').title = ShriI18n.t('minimize');
-    win.el.querySelector('.win-btn-max').title = ShriI18n.t(win.maximized ? 'restore' : 'maximize');
-    win.el.querySelector('.win-btn-close').title = ShriI18n.t('close');
+    win.el.querySelector('.win-btn-snap-left').title = ShriradhakrishnaI18n.t('snapLeft');
+    win.el.querySelector('.win-btn-snap-right').title = ShriradhakrishnaI18n.t('snapRight');
+    win.el.querySelector('.win-btn-min').title = ShriradhakrishnaI18n.t('minimize');
+    win.el.querySelector('.win-btn-max').title = ShriradhakrishnaI18n.t(win.maximized ? 'restore' : 'maximize');
+    win.el.querySelector('.win-btn-close').title = ShriradhakrishnaI18n.t('close');
   }
 
   function focusWindow(id) {
@@ -527,7 +527,7 @@
       btn.setAttribute('role', 'tab');
       const isActive = win.el.classList.contains('is-focused') && !win.minimized;
       if (isActive) btn.classList.add('is-active');
-      const title = ShriI18n.t(win.def.titleKey);
+      const title = ShriradhakrishnaI18n.t(win.def.titleKey);
       btn.title = title;
       btn.innerHTML = `<span aria-hidden="true">${escapeHtml(win.def.icon)}</span><span class="taskbar-win-title">${escapeHtml(title)}</span>`;
       btn.onclick = () => {
@@ -548,7 +548,7 @@
       btn.type = 'button';
       btn.className = 'desktop-icon';
       btn.setAttribute('role', 'listitem');
-      const label = ShriI18n.t(def.titleKey);
+      const label = ShriradhakrishnaI18n.t(def.titleKey);
       btn.title = label;
       btn.innerHTML = `
         <span class="desktop-icon-glyph" aria-hidden="true">${escapeHtml(def.icon)}</span>
@@ -582,7 +582,7 @@
     const q = filterQuery.trim().toLowerCase();
     grid.innerHTML = '';
     for (const def of apps.values()) {
-      const name = ShriI18n.t(def.titleKey);
+      const name = ShriradhakrishnaI18n.t(def.titleKey);
       if (q && !name.toLowerCase().includes(q) && !def.id.toLowerCase().includes(q)) continue;
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -655,7 +655,7 @@
     const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
     applyTheme(next);
     const labelKey = next === 'light' ? 'themeLight' : next === 'grayscale' ? 'themeGrayscale' : 'themeDark';
-    toast(`${ShriI18n.t('setTheme')}: ${ShriI18n.t(labelKey)}`);
+    toast(`${ShriradhakrishnaI18n.t('setTheme')}: ${ShriradhakrishnaI18n.t(labelKey)}`);
   }
 
   function applyWallpaper(wp) {
@@ -676,21 +676,21 @@
     if (!badge || !text) return;
     const online = navigator.onLine;
     badge.classList.toggle('is-offline', !online);
-    text.textContent = ShriI18n.t(online ? 'online' : 'offline');
-    badge.title = ShriI18n.t(online ? 'online' : 'offline');
+    text.textContent = ShriradhakrishnaI18n.t(online ? 'online' : 'offline');
+    badge.title = ShriradhakrishnaI18n.t(online ? 'online' : 'offline');
   }
 
   function updateClock() {
     const timeEl = document.getElementById('clock-time');
     const dateEl = document.getElementById('clock-date');
     if (!timeEl || !dateEl) return;
-    const formatted = ShriI18n.formatDateTime(new Date());
+    const formatted = ShriradhakrishnaI18n.formatDateTime(new Date());
     timeEl.textContent = formatted.time;
     dateEl.textContent = formatted.date;
   }
 
   function syncTranslations() {
-    const t = ShriI18n.t;
+    const t = ShriradhakrishnaI18n.t;
     document.getElementById('desktop-hero-title').textContent = t('osName');
     document.getElementById('desktop-hero-subtitle').textContent = t('osTagline');
     const chEl = document.getElementById('connect-heading'); if (chEl) chEl.textContent = t('connectHeading');
@@ -713,7 +713,7 @@
     document.getElementById('theme-toggle-btn').title = t('themeToggle');
     document.getElementById('taskbar-clock').title = t('appTaskMgr');
 
-    const lang = ShriI18n.getLang();
+    const lang = ShriradhakrishnaI18n.getLang();
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.classList.toggle('is-active', btn.dataset.lang === lang);
     });
@@ -733,7 +733,7 @@
     ShriVFS.exportSnapshot().then((snap) => {
       const stamp = new Date().toISOString().slice(0, 10);
       ShriVFS.downloadHostFile(`shriradhakrishna-sanganaka-${stamp}.sanganaka.json`, JSON.stringify(snap, null, 2), 'application/json');
-      toast(ShriI18n.t('toastSnapshotSaved'));
+      toast(ShriradhakrishnaI18n.t('toastSnapshotSaved'));
     });
   }
 
