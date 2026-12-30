@@ -2009,6 +2009,9 @@ html[data-theme="grayscale"] .meter-fill {
 
 /* Separate Connect Section (Official YouTube Channel, LinkedIn, X) */
 .srk-connect-section {
+  box-sizing: border-box;
+  text-align: center;
+  justify-content: center;
   width: 100%;
   background: transparent;
   border-top: 1.5px solid transparent;

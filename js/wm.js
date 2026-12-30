@@ -695,6 +695,8 @@
     document.getElementById('desktop-hero-subtitle').textContent = t('osTagline');
     const chEl = document.getElementById('connect-heading'); if (chEl) chEl.textContent = t('connectHeading');
     const cyEl = document.getElementById('connect-yt-label'); if (cyEl) cyEl.textContent = t('officialChannel');
+    const clEl = document.getElementById('connect-li-label'); if (clEl) clEl.textContent = t('officialLinkedIn');
+    const cxEl = document.getElementById('connect-x-label'); if (cxEl) cxEl.textContent = t('officialX');
     document.getElementById('attr-initiative').textContent = t('initiative');
     document.getElementById('attr-source-link').textContent = t('sourceLink');
     document.getElementById('start-os-name').textContent = t('osName');
